@@ -10,3 +10,5 @@
 <img width="280" height="210" alt="707226B1-1B6C-45D1-88AA-6676D3B9983F" src="https://github.com/user-attachments/assets/7346a000-9804-4d20-818a-569775d6e0cd" />
 <br />
 <sub>hm to my friends who don’t have git: rai . violet . toast . kaidou ^^<sub />
+<br />
+c+h freely!! idm!!! (´∀｀=)
