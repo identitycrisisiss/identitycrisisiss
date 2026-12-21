@@ -4,7 +4,7 @@
 ![typing](https://readme-typing-svg.demolab.com?font=Chewy&duration=4000&color=FFDD7F&lines=bring+joy+to+the+world;Thats+the+thing+to+do^_^;but+the+world+does+not+revolve;around+YOU!(￣^￣);dont+be+a+jerk^^;its+christmas!!!＾∇＾)
 <br />
 <p align="center">
-  <sub>atabook . <a href="https://spongebobl.straw.page">strawpage <a/> . <a href="https://guns.lol/spongebobl">gunslol <a/></sub>
+  <sub><a href="https://crisis.atabook.org.">新book <a/> . <a href="https://spongebobl.straw.page">strawpage <a/> . <a href="https://guns.lol/spongebobl">gunslol <a/></sub>
 </p>
 
 <img width="280" height="210" alt="707226B1-1B6C-45D1-88AA-6676D3B9983F" src="https://github.com/user-attachments/assets/7346a000-9804-4d20-818a-569775d6e0cd" />
