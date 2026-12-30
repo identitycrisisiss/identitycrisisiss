@@ -8,7 +8,7 @@
 <br />
 <br />
 
-[![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fidentitycrisisiss&label=people%20t%CC%B6a%CC%B6k%CC%B6e%CC%B6n%CC%B6%20cutened!%20&labelColor=%23ffb0cf&countColor=%23ea4aaa&style=plastic)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fidentitycrisisiss)
+[![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fidentitycrisisiss&label=people%20saved!&labelColor=%23f1f1f1&countColor=%23132136&style=plastic&labelStyle=lower)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fidentitycrisisiss)
 
 <img width="895" height="200" alt="AD396D1E-17F5-406B-A524-D3E75C850219" src="https://github.com/user-attachments/assets/2b26e6db-1464-4c2c-bcd3-c6b87ec02c93" />
 <br />
