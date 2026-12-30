@@ -21,7 +21,4 @@
 
 
 <br />
-<sub>hm to my friends who don’t have git: rai . violet . toast . kaidou ^^<sub />
-<br />
-c+h freely!! idm!!! (´∀｀=)
 
