@@ -4,8 +4,12 @@
 <div align="center">
 ᵈᵉˢⁱʳᵉ ᵛⁱᵒˡᵉⁿᵗˡʸ ᵃⁿᵈ ⁱ ʷᵃⁱᵗ
 </div>
+<br />
+<br />
+<img width="895" height="200" alt="AD396D1E-17F5-406B-A524-D3E75C850219" src="https://github.com/user-attachments/assets/2b26e6db-1464-4c2c-bcd3-c6b87ec02c93" />
 
-
+<br />
+<br />
 <br />
 <p align="center">
   <sub><a href="https://crisis.atabook.org">新book <a/> . <a href="https://spongebobl.straw.page">strawpage <a/> . <a href="https://guns.lol/spongebobl">gunslol <a/><sub>
