@@ -1,4 +1,5 @@
-<img width="736" height="300" alt="51EC9DAD-6CA6-44F3-8963-4017456536B5" src="https://github.com/user-attachments/assets/e6d4515a-67f9-4210-a2b3-8a56349b3b01" />
+<img width="439" height="175" alt="E9683CD3-0D7D-493C-8086-6F0E91D612DB" src="https://github.com/user-attachments/assets/7249e123-755b-4e53-89ca-6036b7264d78" />
+
 
 
 <div align="center">
