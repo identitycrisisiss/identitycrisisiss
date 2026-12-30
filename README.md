@@ -1,5 +1,8 @@
 <img width="1080" height="360" alt="IMG_8464" src="https://github.com/user-attachments/assets/40c51e33-2137-4570-bcea-9b34b8dd5056" />
+
+<div align="center">
 ᵈᵉˢⁱʳᵉ ᵛⁱᵒˡᵉⁿᵗˡʸ ᵃⁿᵈ ⁱ ʷᵃⁱᵗ
+</div>
 
 
 <br />
