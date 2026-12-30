@@ -16,7 +16,7 @@
 <br />
 <br />
 <p align="center">
-  <sub><a href="https://crisis.atabook.org">新book <a/> . <a href="https://spongebobl.straw.page">strawpage <a/> . <a href="https://guns.lol/spongebobl">gunslol <a/><sub>
+  <sub><a href="https://crisis.atabook.org">新book <a/> . <a href="https://guns.lol/identitycrisisis">gunslol <a/><sub>
 </p>
 
 
