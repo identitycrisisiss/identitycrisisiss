@@ -10,12 +10,12 @@
 </div>
 <br />
 <br />
-
+  
+[![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fidentitycrisisiss&label=people%20saved!&labelColor=%23f1f1f1&countColor=%23b0adac&style=plastic)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fidentitycrisisiss)
+  
 <p align="center">
 <img width="735" height="280" alt="IMG_8592" src="https://github.com/user-attachments/assets/5cd8be5b-12fc-440b-9388-3dca3e24423e" />
-
 </p>
-
 <br />
 <br />
 <br />
