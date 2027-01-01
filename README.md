@@ -14,7 +14,10 @@
 
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fidentitycrisisiss&label=people%20saved!&labelColor=%23f1f1f1&countColor=%23132136&style=plastic&labelStyle=lower)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fidentitycrisisiss)
 
-<img width="895" height="200" alt="AD396D1E-17F5-406B-A524-D3E75C850219" src="https://github.com/user-attachments/assets/2b26e6db-1464-4c2c-bcd3-c6b87ec02c93" />
+<p align="center">
+<img width="650" height="330" alt="ACFAD029-7903-4D5D-B6E2-034447524837" src="https://github.com/user-attachments/assets/376c7d2e-4cee-4b61-a696-c6abe389112b" />
+</p>
+
 <br />
 <br />
 <br />
